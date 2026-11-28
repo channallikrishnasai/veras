@@ -1,0 +1,9 @@
+{
+  "name": "veras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Watch brand concept: a hand-forged silver watch in a scroll-driven film.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
